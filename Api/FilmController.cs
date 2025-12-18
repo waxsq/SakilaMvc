@@ -1,6 +1,7 @@
 ﻿using Microsoft.AspNetCore.Mvc;
 using SakilaMvc.Models;
-using SakilaMvc.Service;
+using SakilaMvc.Models.Dto;
+using SakilaMvc.Services;
 
 namespace SakilaMvc.Api
 {
@@ -15,7 +16,7 @@ namespace SakilaMvc.Api
             _filmService = filmService;
         }
         [HttpGet]
-        public Task<List<Film>> QueryAll()
+        public Task<List<FilmDto>> QueryAll()
         {
             return _filmService.QueryAll();
         }

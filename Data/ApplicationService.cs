@@ -1,4 +1,4 @@
-﻿using SakilaMvc.Service;
+﻿using SakilaMvc.Services;
 
 namespace SakilaMvc.Data
 {

@@ -1,0 +1,20 @@
+[
+  {
+    "ContainingType": "SakilaMvc.Api.FilmController",
+    "Method": "QueryAll",
+    "RelativePath": "film",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[SakilaMvc.Models.Film, SakilaMvc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  }
+]
