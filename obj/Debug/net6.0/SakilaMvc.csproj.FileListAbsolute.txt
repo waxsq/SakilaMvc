@@ -92,3 +92,4 @@ D:\Code\SakilaMvc\obj\Debug\net6.0\refint\SakilaMvc.dll
 D:\Code\SakilaMvc\obj\Debug\net6.0\SakilaMvc.pdb
 D:\Code\SakilaMvc\obj\Debug\net6.0\SakilaMvc.genruntimeconfig.cache
 D:\Code\SakilaMvc\obj\Debug\net6.0\ref\SakilaMvc.dll
+C:\Users\16483\source\repos\SakilaMvc\obj\Debug\net6.0\SakilaMvc.sourcelink.json

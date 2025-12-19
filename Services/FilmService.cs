@@ -112,21 +112,112 @@ namespace SakilaMvc.Services
             return _context.Films.Count();
         }
 
-
+        /// <summary>
+        /// 找出电影数量超过50部的评级类型
+        /// </summary>
+        /// <returns></returns>
         public async Task<List<Film>> QueryMore50Films()
         {
-            var popularRatings = await _context.Films
+            return await _context.Films
                 .GroupBy(f => f.Rating)
                 .Where(g => g.Count() > 50)
-                .Select(g => g.Key)
-                .ToListAsync();
-            return await _context.Films
-                .Where(f => popularRatings.Contains(f.Rating))
-                .Select(f => new Film
+                .Select(g => new Film
                 {
-                    Rating = f.Rating
+                    Rating = g.Key
                 })
                 .ToListAsync();
+        }
+
+        /// <summary>
+        /// 计算每部电影的每日租金成本（rental_rate/rental_duration）
+        /// </summary>
+        /// <returns></returns>
+        public async Task<List<Film>> QueryFilmAvaRental()
+        {
+            return await _context.Films
+                .Select(f => new Film
+                {
+                    Title = f.Title,
+                    RentalRate = Math.Round(f.RentalDuration.Equals(0) ? 0 : f.RentalRate / f.RentalDuration, 2)
+                })
+                .ToListAsync();
+        }
+
+
+        /// <summary>
+        /// 查询电影，先按评级排序，同评级内按租金降序排列
+        /// </summary>
+        /// <returns></returns>
+        public async Task<List<Film>> QueryAllOrder()
+        {
+            return await _context.Films
+                .OrderByDescending(f => f.Rating)
+                .ThenBy(f => f.RentalRate)
+                .Select(f => new Film
+                {
+                    Title = f.Title,
+                    Rating = f.Rating,
+                    RentalRate = f.RentalRate
+                })
+                .ToListAsync();
+        }
+
+
+        public async Task<List<FilmDto>> QueryTitleCategory()
+        {
+
+            return  await _context.Films
+               .SelectMany(f => f.FilmCategories,(film,filmCategory) => new FilmDto
+               {
+                   Title =film.Title,
+                   CategoryName = filmCategory.Category.Name
+               })
+                .ToListAsync();
+        }
+
+        /// <summary>
+        /// 查询同一年发行的电影
+        /// </summary>
+        /// <returns></returns>
+        public async Task<List<FilmDto>> QuerySameYear()
+        {
+            return await (
+                from film1 in _context.Films
+                join film2 in _context.Films on film1.ReleaseYear equals film1.ReleaseYear
+                select new FilmDto
+                {
+                    Title = film1.Title,
+                    SameTitle = film2.Title,
+                    ReleaseYear = film2.ReleaseYear
+                }).ToListAsync();
+        }
+
+        /// <summary>
+        /// 找出租金高于平均租金的电影
+        /// </summary>
+        /// <returns></returns>
+        public async Task<List<FilmDto>> QueryMoreAva()
+        {
+            return await _context.Films
+                .Where(c => _context.Films.Average(c => c.RentalRate) <= c.RentalRate)
+                .Select(c => new FilmDto
+                {
+                    Title = c.Title,
+                    RentalRate = c.RentalRate
+                })
+                .ToListAsync();
+        }
+
+        public async Task<List<FilmDto>> QueryMaxRateTop1()
+        {
+            return await (
+                from f in _context.Films
+                where f.FilmId == (
+                    from f1 in _context.Films
+                    join fc in _context.FilmCategories on f1.FilmId equals fc.FilmId
+                    group fc.CategoryId into new {}
+                )
+                          )
         }
     }
 }

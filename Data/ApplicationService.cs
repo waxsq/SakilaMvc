@@ -12,6 +12,7 @@ namespace SakilaMvc.Data
         public static IServiceCollection RegisterService(this IServiceCollection services)
         {
             services.AddSingleton<FilmService>();
+            services.AddSingleton<CustomerService>();
             return services;
         }
 

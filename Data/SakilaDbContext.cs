@@ -50,7 +50,10 @@ namespace SakilaMvc.Data
                 var mysqlConn = _configuration.GetConnectionString("MysqlConn");
                 optionsBuilder.UseMySql(mysqlConn,
                     MySqlServerVersion.AutoDetect(mysqlConn))
-                    .UseSnakeCaseNamingConvention();
+                    .UseSnakeCaseNamingConvention()
+                    .LogTo(Console.WriteLine, LogLevel.Information)
+                    .EnableSensitiveDataLogging()
+                    .EnableDetailedErrors();
             }
         }
 

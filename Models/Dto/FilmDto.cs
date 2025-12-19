@@ -7,5 +7,9 @@
         public short? ReleaseYear { get; set; }
         public byte RentalDuration { get; set; }
         public decimal RentalRate { get; set; }
+
+        public string? CategoryName { get; set; }
+
+        public string SameTitle { get; set; }
     }
 }
