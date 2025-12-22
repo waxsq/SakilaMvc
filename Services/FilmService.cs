@@ -183,7 +183,7 @@ namespace SakilaMvc.Services
         {
             return await (
                 from film1 in _context.Films
-                join film2 in _context.Films on film1.ReleaseYear equals film1.ReleaseYear
+                join film2 in _context.Films on film1.ReleaseYear equals film2.ReleaseYear
                 select new FilmDto
                 {
                     Title = film1.Title,
@@ -206,18 +206,6 @@ namespace SakilaMvc.Services
                     RentalRate = c.RentalRate
                 })
                 .ToListAsync();
-        }
-
-        public async Task<List<FilmDto>> QueryMaxRateTop1()
-        {
-            return await (
-                from f in _context.Films
-                where f.FilmId == (
-                    from f1 in _context.Films
-                    join fc in _context.FilmCategories on f1.FilmId equals fc.FilmId
-                    group fc.CategoryId into new {}
-                )
-                          )
         }
     }
 }

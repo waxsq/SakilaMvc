@@ -13,6 +13,8 @@ namespace SakilaMvc.Data
         {
             services.AddSingleton<FilmService>();
             services.AddSingleton<CustomerService>();
+            services.AddSingleton<PaymentService>();
+            services.AddSingleton<ActorService>();
             return services;
         }
 

@@ -1,8 +1,82 @@
 [
   {
+    "ContainingType": "SakilaMvc.Api.ActorController",
+    "Method": "QueryAcotrRelation",
+    "RelativePath": "Actor",
+    "HttpMethod": "",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[SakilaMvc.Models.Dto.ActorDto, SakilaMvc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SakilaMvc.Api.CustomerController",
+    "Method": "QueryAllCustomerInfo",
+    "RelativePath": "customer/QueryAllCustomerInfo",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[SakilaMvc.Models.Dto.CustomerDto, SakilaMvc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SakilaMvc.Api.CustomerController",
+    "Method": "QueryAllCustomerInfoLambda",
+    "RelativePath": "customer/QueryAllCustomerInfoLambda",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[SakilaMvc.Models.Dto.CustomerDto, SakilaMvc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
     "ContainingType": "SakilaMvc.Api.FilmController",
     "Method": "QueryAll",
-    "RelativePath": "film",
+    "RelativePath": "film/QueryAll",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[SakilaMvc.Models.Dto.FilmDto, SakilaMvc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SakilaMvc.Api.FilmController",
+    "Method": "QueryAllOrder",
+    "RelativePath": "film/QueryAllOrder",
     "HttpMethod": "GET",
     "IsController": true,
     "Order": 0,
@@ -10,6 +84,96 @@
     "ReturnTypes": [
       {
         "Type": "System.Collections.Generic.List\u00601[[SakilaMvc.Models.Film, SakilaMvc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SakilaMvc.Api.FilmController",
+    "Method": "QueryFilmAvaRental",
+    "RelativePath": "film/QueryFilmAvaRental",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[SakilaMvc.Models.Film, SakilaMvc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SakilaMvc.Api.FilmController",
+    "Method": "QueryLimitFilms",
+    "RelativePath": "film/QueryLimitFilms",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[SakilaMvc.Models.Film, SakilaMvc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SakilaMvc.Api.FilmController",
+    "Method": "QueryMore50Films",
+    "RelativePath": "film/QueryMore50Films",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[SakilaMvc.Models.Film, SakilaMvc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SakilaMvc.Api.FilmController",
+    "Method": "QueryPriceTop5Films",
+    "RelativePath": "film/QueryPriceTop5Films",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[SakilaMvc.Models.Film, SakilaMvc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SakilaMvc.Api.PaymentController",
+    "Method": "QueryIncomeByMonth",
+    "RelativePath": "Payment/QueryIncomeByMonth",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[SakilaMvc.Models.Dto.PaymentDto, SakilaMvc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "application/json"
         ],

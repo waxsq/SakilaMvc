@@ -1044,19 +1044,24 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\16483\\.nuget\\packages\\": {}
+    "C:\\Users\\16224\\.nuget\\packages\\": {},
+    "D:\\Data\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\16483\\source\\repos\\SakilaMvc\\SakilaMvc.csproj",
+      "projectUniqueName": "D:\\Code\\SakilaMvc\\SakilaMvc.csproj",
       "projectName": "SakilaMvc",
-      "projectPath": "C:\\Users\\16483\\source\\repos\\SakilaMvc\\SakilaMvc.csproj",
-      "packagesPath": "C:\\Users\\16483\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\16483\\source\\repos\\SakilaMvc\\obj\\",
+      "projectPath": "D:\\Code\\SakilaMvc\\SakilaMvc.csproj",
+      "packagesPath": "C:\\Users\\16224\\.nuget\\packages\\",
+      "outputPath": "D:\\Code\\SakilaMvc\\obj\\",
       "projectStyle": "PackageReference",
+      "fallbackFolders": [
+        "D:\\Data\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+      ],
       "configFilePaths": [
-        "C:\\Users\\16483\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\16224\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
       "originalTargetFrameworks": [
@@ -1081,7 +1086,8 @@
         "enableAudit": "true",
         "auditLevel": "low",
         "auditMode": "direct"
-      }
+      },
+      "SdkAnalysisLevel": "9.0.300"
     },
     "frameworks": {
       "net6.0": {
@@ -1135,7 +1141,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.204\\RuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306\\RuntimeIdentifierGraph.json"
       }
     }
   }
