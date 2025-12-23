@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SakilaMvc")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b700cf1dcf311402b0c2efc44824842d88739ade")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2edb7b6cee517257b85fe65abf1532c355f4a73f")]
 [assembly: System.Reflection.AssemblyProductAttribute("SakilaMvc")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SakilaMvc")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
