@@ -1,24 +1,7 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "D:\\Code\\SakilaMvc\\",
-  "Documents": [
-    {
-      "AbsoluteMoniker": "D:0:0:{22D7E636-0AA9-474B-B773-5217B105D0F4}|SakilaMvc.csproj|d:\\code\\sakilamvc\\services\\actorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{22D7E636-0AA9-474B-B773-5217B105D0F4}|SakilaMvc.csproj|solutionrelative:services\\actorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{22D7E636-0AA9-474B-B773-5217B105D0F4}|SakilaMvc.csproj|d:\\code\\sakilamvc\\data\\applicationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{22D7E636-0AA9-474B-B773-5217B105D0F4}|SakilaMvc.csproj|solutionrelative:data\\applicationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{22D7E636-0AA9-474B-B773-5217B105D0F4}|SakilaMvc.csproj|d:\\code\\sakilamvc\\models\\dto\\actordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{22D7E636-0AA9-474B-B773-5217B105D0F4}|SakilaMvc.csproj|solutionrelative:models\\dto\\actordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{22D7E636-0AA9-474B-B773-5217B105D0F4}|SakilaMvc.csproj|d:\\code\\sakilamvc\\services\\customerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{22D7E636-0AA9-474B-B773-5217B105D0F4}|SakilaMvc.csproj|solutionrelative:services\\customerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    }
-  ],
+  "Documents": [],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -26,59 +9,11 @@
       "DocumentGroups": [
         {
           "DockedWidth": 222,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": -1,
           "Children": [
             {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "ActorService.cs",
-              "DocumentMoniker": "D:\\Code\\SakilaMvc\\Services\\ActorService.cs",
-              "RelativeDocumentMoniker": "Services\\ActorService.cs",
-              "ToolTip": "D:\\Code\\SakilaMvc\\Services\\ActorService.cs",
-              "RelativeToolTip": "Services\\ActorService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAANAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-22T13:38:34.559Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "ApplicationService.cs",
-              "DocumentMoniker": "D:\\Code\\SakilaMvc\\Data\\ApplicationService.cs",
-              "RelativeDocumentMoniker": "Data\\ApplicationService.cs",
-              "ToolTip": "D:\\Code\\SakilaMvc\\Data\\ApplicationService.cs",
-              "RelativeToolTip": "Data\\ApplicationService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAWAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-22T13:58:02.375Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "CustomerService.cs",
-              "DocumentMoniker": "D:\\Code\\SakilaMvc\\Services\\CustomerService.cs",
-              "RelativeDocumentMoniker": "Services\\CustomerService.cs",
-              "ToolTip": "D:\\Code\\SakilaMvc\\Services\\CustomerService.cs",
-              "RelativeToolTip": "Services\\CustomerService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAADwvwgAAAAyAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-22T13:38:43.634Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "ActorDto.cs",
-              "DocumentMoniker": "D:\\Code\\SakilaMvc\\Models\\Dto\\ActorDto.cs",
-              "RelativeDocumentMoniker": "Models\\Dto\\ActorDto.cs",
-              "ToolTip": "D:\\Code\\SakilaMvc\\Models\\Dto\\ActorDto.cs",
-              "RelativeToolTip": "Models\\Dto\\ActorDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAswAUAAAAjAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-22T12:33:25.067Z",
-              "EditorCaption": ""
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
             }
           ]
         }
